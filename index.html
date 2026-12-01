@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cat World</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #ff9800;
+      color: white;
+      padding: 30px;
+    }
+
+    main {
+      padding: 40px 20px;
+    }
+
+    .cat-card {
+      background: white;
+      max-width: 500px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .cat {
+      font-size: 100px;
+    }
+
+    button {
+      background-color: #ff9800;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #e68900;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🐱 Cat World</h1>
+    <p>A simple website about cats</p>
+  </header>
+
+  <main>
+
+    <div class="cat-card">
+
+      <div class="cat">🐈</div>
+
+      <h2>Welcome!</h2>
+
+      <p>
+        Cats are curious, independent, and playful animals.
+        They also spend a surprisingly large amount of time sleeping.
+      </p>
+
+      <button onclick="showMessage()">
+        Meow!
+      </button>
+
+      <p id="message"></p>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for cats</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent =
+        "Meow! 🐾 Thanks for visiting!";
+    }
+  </script>
+
+</body>
+</html>
